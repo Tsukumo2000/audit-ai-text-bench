@@ -1,0 +1,62 @@
+{
+ "train": {
+  "pairs": 84,
+  "samples": 336,
+  "by_domain": {
+   "finding": 88,
+   "report": 96,
+   "policy": 84,
+   "summary": 68
+  },
+  "by_label": {
+   "0": 84,
+   "1": 252
+  },
+  "by_source": {
+   "human": 84,
+   "deepseek": 84,
+   "qwen": 84,
+   "kimi": 84
+  }
+ },
+ "dev": {
+  "pairs": 18,
+  "samples": 72,
+  "by_domain": {
+   "finding": 24,
+   "summary": 20,
+   "report": 16,
+   "policy": 12
+  },
+  "by_label": {
+   "0": 18,
+   "1": 54
+  },
+  "by_source": {
+   "human": 18,
+   "deepseek": 18,
+   "qwen": 18,
+   "kimi": 18
+  }
+ },
+ "test": {
+  "pairs": 18,
+  "samples": 72,
+  "by_domain": {
+   "summary": 28,
+   "report": 12,
+   "finding": 24,
+   "policy": 8
+  },
+  "by_label": {
+   "0": 18,
+   "1": 54
+  },
+  "by_source": {
+   "human": 18,
+   "deepseek": 18,
+   "qwen": 18,
+   "kimi": 18
+  }
+ }
+}
