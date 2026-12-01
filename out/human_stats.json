@@ -1,0 +1,21 @@
+{
+  "units": 1493,
+  "rejected": 58,
+  "by_domain": {
+    "finding": 997,
+    "report": 371,
+    "summary": 85,
+    "policy": 40
+  },
+  "by_doc_type": {
+    "result": 22,
+    "workreport": 204,
+    "commentary": 72,
+    "rectify": 1155,
+    "policy": 40
+  },
+  "chars_min": 180,
+  "chars_p50": 210,
+  "chars_max": 495,
+  "docs_used": 19
+}
