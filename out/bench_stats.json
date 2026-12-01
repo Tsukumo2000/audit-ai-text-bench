@@ -1,0 +1,22 @@
+{
+ "samples": 480,
+ "pairs": 120,
+ "by_label": {
+  "0": 120,
+  "1": 360
+ },
+ "by_domain": {
+  "finding": 136,
+  "report": 124,
+  "summary": 116,
+  "policy": 104
+ },
+ "by_source": {
+  "human": 120,
+  "deepseek": 120,
+  "qwen": 120,
+  "kimi": 120
+ },
+ "len_mean_h": 223.9,
+ "len_mean_a": 231.5
+}
