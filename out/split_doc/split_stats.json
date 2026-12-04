@@ -1,0 +1,79 @@
+{
+ "train": {
+  "docs": [
+   "c10330599",
+   "c10382274",
+   "c10382443",
+   "c10423410",
+   "c10423754",
+   "c10423857",
+   "c10619920",
+   "c10758168",
+   "c10792910",
+   "c10792969",
+   "c10793043",
+   "hn_jd_2022_12",
+   "hn_jd_2023_09",
+   "pol_mof_as30",
+   "pol_mof_si_supp",
+   "policy_11hao_c",
+   "policy_cpa_insurance",
+   "policy_mgmt_acct_804",
+   "policy_sustain_6101",
+   "rep_sc_zg_07",
+   "rep_sc_zg_18",
+   "rep_sc_zg_2022",
+   "rep_sc_zg_2023",
+   "rep_sh_2024",
+   "sum_sc_jd_17",
+   "sum_sc_jd_19"
+  ],
+  "pairs": 88,
+  "samples": 352,
+  "by_domain": {
+   "finding": 15,
+   "summary": 28,
+   "report": 26,
+   "policy": 19
+  }
+ },
+ "test": {
+  "docs": [
+   "c10338025",
+   "c10489230",
+   "c10620150",
+   "pol_mof_as20",
+   "policy_nkzj2",
+   "rep_sc_zg_16",
+   "rep_sc_zg_20",
+   "rep_sc_zg_2021"
+  ],
+  "pairs": 33,
+  "samples": 132,
+  "by_domain": {
+   "finding": 6,
+   "summary": 6,
+   "report": 14,
+   "policy": 7
+  }
+ },
+ "dev": {
+  "docs": [
+   "c10337949",
+   "c10620196",
+   "hn_zg_2021_14",
+   "pol_audit_standard_gov",
+   "policy_audit_office_rule",
+   "rep_sh_2022",
+   "rep_shanghai_2025"
+  ],
+  "pairs": 25,
+  "samples": 100,
+  "by_domain": {
+   "finding": 7,
+   "summary": 10,
+   "report": 2,
+   "policy": 6
+  }
+ }
+}
