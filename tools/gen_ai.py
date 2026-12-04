@@ -265,6 +265,8 @@ def main() -> int:
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--import", dest="import_file", default="")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--anchor-file", default="",
+                    help="从文件读 anchor id 列表（每行一个），覆盖 --plan")
     ap.add_argument("--skip-existing", action="store_true",
                     help="跳过 ai_pool 里已有的 (provider, anchor) 组合")
     args = ap.parse_args()
@@ -276,7 +278,16 @@ def main() -> int:
         print("先跑 ingest_human.py")
         return 1
     pool = [json.loads(l) for l in POOL.read_text(encoding="utf-8").splitlines() if l.strip()]
-    anchors = select_anchors(pool, plan, args.seed)
+    # 有 anchor 文件时，直接从 pool 按 id 取，不走 plan 抽样
+    if getattr(args, "anchor_file", ""):
+        from pathlib import Path as _Path
+        _want = [x.strip() for x in _Path(args.anchor_file).read_text(encoding="utf-8").splitlines() if x.strip()]
+        _by_id = {r["id"]: r for r in pool}
+        anchors = [_by_id[i] for i in _want if i in _by_id and clean_anchor(_by_id[i])]
+        print(f"从 anchor 文件载入 {len(anchors)} 个")
+    else:
+        anchors = select_anchors(pool, plan, 2026)
+
     if args.skip_existing and AI_POOL.exists():
         done = set()
         for line in AI_POOL.read_text(encoding="utf-8").splitlines():
